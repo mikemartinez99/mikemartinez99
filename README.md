@@ -13,7 +13,7 @@
 #### Check out my blog / portfolio, **[Compute and Conquer](https://mikemartinez99.github.io/)** by clicking the icon to the right!
 
 - Research scientist at the **Dartmouth Genomic Data Science Core**, supporting biomedical researchers across Dartmouth and beyond.  
-- R package developer of **RGenEDA** to aid in the analysis of genomics data.
+- R package developer of **RGenEDA** and **ORATools** to aid in the analysis of genomics data.
 - Experienced in **bulk RNA-seq**, **single-cell (RNA/ATAC)**, **metagenomics**, and **Snakemake pipeline development**.  
 - Passionate about **reproducible pipelines and tools**, **data visualization**, and **genomics data**.
 - On a side-quest to learn **Rust**!
